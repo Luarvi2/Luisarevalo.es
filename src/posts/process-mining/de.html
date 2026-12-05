@@ -1,0 +1,54 @@
+<p>Dein Prozess hat ein Diagramm. In deinen Systemen hat er Dutzende Varianten, manchmal Hunderte.</p>
+      <p>Das habe ich in fast jedem Unternehmen gesehen, in dem ich gearbeitet habe. Das offizielle Verfahren zeigt einen sauberen Weg aus fünf oder sechs Schritten. Dann schaust du dir an, wie die letzten paar Tausend Fälle tatsächlich bearbeitet wurden, und es zeigt sich etwas anderes: Schritte, die sich wiederholen, Freigaben, die zurückgehen, Fälle, die tagelang liegen bleiben, weil sie auf jemanden oder etwas warten. Und fast immer gilt dieselbe Regel: Die meisten Fälle folgen einer Handvoll Wege, und der Rest, eine Minderheit, verursacht einen großen Teil der Kosten.</p>
+      <figure class="post-figure">
+        <img src="../../../img/process-mining-de.png" alt="Zwei Diagramme nebeneinander. Links der offizielle Prozess: Eingang, Befundung, Reparatur, Prüfung und Freigabe in einer geraden Linie. Rechts der tatsächliche Prozess mit denselben Schritten, verbunden durch viele Pfeile: Schleifen von der Prüfung zurück zur Reparatur, wiederholte Befundungen und tagelanges Warten auf Teile und Freigaben." width="720" height="420" loading="lazy">
+        <figcaption>Der Weg, den wir zeichnen, und der Weg, den wir leben. Das Teure liegt selten in den Schritten, sondern dazwischen.</figcaption>
+      </figure>
+
+      <h2>Was Process Mining ist, in zwei Sätzen</h2>
+      <p>Jedes System im Unternehmen (das ERP, das Instandhaltungssystem, der Einkauf) hinterlässt eine Spur: welcher Fall, welche Tätigkeit und wann. Process Mining nimmt diese Spur und rekonstruiert, wie der Prozess wirklich abläuft, mit all seinen Varianten, statt wie wir glauben, dass er abläuft.</p>
+      <p>Es ist wie der Flugschreiber eines Flugzeugs, nur für einen Prozess: Er sagt dir nicht, was passieren sollte, sondern was passiert ist.</p>
+
+      <h2>Wo der Wert verloren geht</h2>
+      <p>Wenn du alle Varianten zusammen siehst, taucht das verlorene Geld an zwei Stellen auf.</p>
+      <h3>1. Änderungen</h3>
+      <p>Nacharbeitsschleifen, Aufträge, die nach der Freigabe geändert werden, Aufgaben, die dreimal neu zugewiesen werden, eine Befundung, die wiederholt werden muss, weil eine Angabe fehlte. Jeder Schritt zurück kostet jemanden Stunden und verlängert außerdem den ganzen Fall.</p>
+      <h3>2. Wartezeiten</h3>
+      <p>Das überrascht am meisten. Wenn du die Zeit, in der wirklich jemand an einem Fall arbeitet, mit der Gesamtdauer bis zum Abschluss vergleichst, ist der Unterschied meist riesig. In vielen Prozessen, die ich analysiert habe, war die echte Arbeit nur ein kleiner Bruchteil der Gesamtzeit. Der Rest war Warten: ein Teil, das nicht kommt, eine fehlende Unterschrift, ein Fall im Postfach von jemandem, der im Urlaub ist.</p>
+      <p>Wir optimieren meist die Schritte, weil dort Menschen arbeiten. Aber das Geld versickert zwischen den Schritten, wo niemand hinschaut.</p>
+
+      <h2>Ein Beispiel aus der Instandhaltung</h2>
+      <p>Nehmen wir eine Werkstatt, die Flugzeugkomponenten repariert (die Zahlen sind ein Beispiel, nicht aus einer echten Werkstatt). Sie bekommt rund 2.000 Aufträge im Jahr. Der offizielle Weg ist einfach: Eingang, Befundung, Reparatur, Prüfung und Freigabe.</p>
+      <p>Wenn man den Prozess aus den Daten rekonstruiert, tauchen unter anderem diese Varianten auf:</p>
+      <ul>
+        <li><strong>Der Idealweg:</strong> 60 % der Aufträge, im Schnitt etwa 12 Tage.</li>
+        <li><strong>„Warten auf Teile“:</strong> 18 % bleiben vor der Reparatur liegen, im Schnitt 9 Tage länger.</li>
+        <li><strong>„Prüfung nicht bestanden“:</strong> 7 % fallen durch die Prüfung, gehen zurück in die Reparatur und werden erneut geprüft. Rund 6 Technikerstunden und 5 Kalendertage mehr.</li>
+      </ul>
+      <p>Keine dieser Varianten steht im Verfahren. Alle stehen in den Daten.</p>
+
+      <h2>Einen Euro-Betrag daranschreiben</h2>
+      <p>Hier hört Process Mining auf, ein hübsches Bild zu sein, und wird für die Geschäftsführung interessant. Die Rechnung ist einfach:</p>
+      <p><strong>Anzahl der Fälle der Variante × zusätzliche Zeit × Kosten dieser Zeit</strong></p>
+      <p>Mit dem Beispiel von oben:</p>
+      <ul>
+        <li><strong>Nacharbeit:</strong> 140 Aufträge × 6 Stunden × 80 € pro Stunde ≈ 67.000 € im Jahr.</li>
+        <li><strong>Warten auf Teile:</strong> 360 Aufträge × 9 Tage = über 3.200 Tage, an denen Komponenten stillstehen. Wenn jeder Tag, an dem eine Komponente fehlt, 150 € kostet (für Reserveteile, Leasing oder Vertragsstrafen), sind das rund 490.000 € im Jahr.</li>
+      </ul>
+      <p>Die Nacharbeit sieht jeder, und sie wird meist zuerst angegangen. Das Warten, das auf niemandes Aufgabenliste steht, kostet siebenmal so viel. Und wenn die wartende Komponente diejenige ist, die ein Flugzeug am Boden hält, schießt die Zahl in die Höhe.</p>
+      <p>Deshalb ist es so wertvoll, alle Varianten zu kennen: Du siehst, wo das Geld liegt, bevor du entscheidest, wo du die Arbeit hineinsteckst.</p>
+
+      <h2>Wo die KI ins Spiel kommt</h2>
+      <p>Process Mining ist nicht neu. Neu ist, was wir tun können, sobald wir den echten Prozess sehen:</p>
+      <ul>
+        <li><strong>Erklären, warum jede Variante entsteht.</strong> Die KI kann die Varianten mit Teiletyp, Lieferant, Schicht oder Kunde abgleichen und dir sagen, was die Fälle gemeinsam haben, die vom Weg abkommen.</li>
+        <li><strong>Lesen, was im Protokoll nicht steht.</strong> Das System weiß, dass ein Auftrag neun Tage lag, aber der Grund steht meist in einem Freitext-Kommentar. Darüber habe ich in <a href="../ia-mro/">KI in der Instandhaltung: Die Antwort steht schon da</a> geschrieben: Die Information ist da, nur hatte niemand Zeit, sie zu lesen.</li>
+        <li><strong>Warnen, bevor es passiert.</strong> Mit der Historie der Varianten kann ein Modell vorhersagen, welcher offene Auftrag wahrscheinlich bei „Warten auf Teile“ landet, und den nächsten Schritt vorschlagen: das Ersatzteil heute bestellen, nicht in einer Woche.</li>
+      </ul>
+      <p>Und ein Hinweis: Auch die Einsparungen einer Verbesserung muss man sauber messen. Wenn du eine Wartezeit beseitigst und die Durchlaufzeit sinkt, prüf, ob sie nicht aus einem anderen Grund gesunken ist. Darüber habe ich in <a href="../medir-impacto/">Weißt du wirklich, was dir die KI gebracht hat?</a> geschrieben.</p>
+
+      <h2>Wohin das meiner Meinung nach führt</h2>
+      <p>Ich glaube, in zwei oder drei Jahren wird Process Mining kein einmaliges Projekt von ein paar Monaten mehr sein, sondern etwas Fortlaufendes, wie ein Überwachungssystem: Der Prozess beobachtet sich selbst, und die KI meldet sich, wenn ein Fall vom Weg abzukommen beginnt, nicht erst drei Monate später in einem Bericht.</p>
+      <p>Und noch etwas. Je mehr Arbeit KI-Agenten übernehmen, desto mehr Spuren hinterlassen auch sie. Process Mining wird einer der besten Wege sein, herauszufinden, was unsere Agenten wirklich tun, welchen Wegen sie folgen und wo sie hängen bleiben. Wir werden Agenten so prüfen, wie wir heute Prozesse prüfen.</p>
+      <p>Mein Rat ist einfach: Optimier nicht den Prozess, den du gezeichnet hast, sondern den, den du lebst.</p>
+      <p>Eine Frage an dich: Weißt du, wie viele Varianten der wichtigste Prozess deines Teams hat und wie viel Zeit jeder Fall mit Warten verbringt?</p>

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "tags": [
+    "datos",
+    "aviacion",
+    "productividad"
+  ],
+  "es": {
+    "title": "El proceso que crees tener y el que de verdad tienes",
+    "desc": "Tu proceso tiene un diagrama y decenas de variantes. Con process mining se ven todas, y con ellas el dinero que se pierde en retrabajos y, sobre todo, en esperas. Un ejemplo de mantenimiento aeronáutico y lo que añade la IA.",
+    "read": "6 min de lectura"
+  },
+  "en": {
+    "title": "The process you think you have and the one you really have",
+    "desc": "Your process has one diagram and dozens of variants. Process mining shows them all, and with them the money lost to rework and, above all, to waiting. An aircraft maintenance example and what AI adds.",
+    "read": "6 min read"
+  },
+  "de": {
+    "title": "Der Prozess, den du zu haben glaubst, und der, den du wirklich hast",
+    "desc": "Dein Prozess hat ein Diagramm und Dutzende Varianten. Mit Process Mining siehst du sie alle und damit das Geld, das in Nacharbeit und vor allem im Warten verloren geht. Ein Beispiel aus der Luftfahrt-Instandhaltung und was die KI beiträgt.",
+    "read": "6 Min. Lesezeit"
+  }
+}
