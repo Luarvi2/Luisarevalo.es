@@ -5,19 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>When AI writes almost all the code · Luis Arévalo</title>
 <meta name="description" content="Anthropic says over 90% of its code is now written by its own AI, and that it may be close to “dramatically accelerated” progress. What this could mean for aviation and defence, seen through an aerospace engineer&#x27;s eyes.">
+<meta name="author" content="Luis Arévalo">
 <link rel="canonical" href="https://luisarevalo.es/en/blog/ia-acelera/">
 <link rel="alternate" hreflang="es" href="https://luisarevalo.es/blog/ia-acelera/">
 <link rel="alternate" hreflang="en" href="https://luisarevalo.es/en/blog/ia-acelera/">
 <link rel="alternate" hreflang="de" href="https://luisarevalo.es/de/blog/ia-acelera/">
 <link rel="alternate" hreflang="x-default" href="https://luisarevalo.es/en/blog/ia-acelera/">
 <link rel="alternate" type="application/rss+xml" title="Luis Arévalo" href="https://luisarevalo.es/en/feed.xml">
+<link rel="alternate" type="text/markdown" title="Markdown" href="https://luisarevalo.es/en/blog/ia-acelera/index.html.md">
+<meta property="og:site_name" content="Luis Arévalo">
 <meta property="og:type" content="article">
-<meta property="og:title" content="When AI writes almost all the code · Luis Arévalo">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:title" content="When AI writes almost all the code">
 <meta property="og:description" content="Anthropic says over 90% of its code is now written by its own AI, and that it may be close to “dramatically accelerated” progress. What this could mean for aviation and defence, seen through an aerospace engineer&#x27;s eyes.">
 <meta property="og:url" content="https://luisarevalo.es/en/blog/ia-acelera/">
-<meta property="og:image" content="https://luisarevalo.es/foto-luis.jpg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://luisarevalo.es/img/og/ia-acelera-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="When AI writes almost all the code">
 <meta property="article:published_time" content="2026-11-07">
+<meta property="article:author" content="Luis Arévalo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="When AI writes almost all the code">
+<meta name="twitter:description" content="Anthropic says over 90% of its code is now written by its own AI, and that it may be close to “dramatically accelerated” progress. What this could mean for aviation and defence, seen through an aerospace engineer&#x27;s eyes.">
+<meta name="twitter:image" content="https://luisarevalo.es/img/og/ia-acelera-en.png">
+<meta name="twitter:image:alt" content="When AI writes almost all the code">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"When AI writes almost all the code","description":"Anthropic says over 90% of its code is now written by its own AI, and that it may be close to “dramatically accelerated” progress. What this could mean for aviation and defence, seen through an aerospace engineer's eyes.","datePublished":"2026-11-07","inLanguage":"en","url":"https://luisarevalo.es/en/blog/ia-acelera/","mainEntityOfPage":"https://luisarevalo.es/en/blog/ia-acelera/","image":"https://luisarevalo.es/img/og/ia-acelera-en.png","author":{"@type":"Person","name":"Luis Arévalo","url":"https://luisarevalo.es/","image":"https://luisarevalo.es/foto-luis.jpg","jobTitle":"Aerospace engineer","sameAs":["https://www.linkedin.com/in/luisarevalo-"],"knowsLanguage":["es","en","de"]},"keywords":["Aviation","Safety","Leadership","Predictions"]}</script>
+<script>try{if(localStorage.getItem('modo')==='agente')document.documentElement.classList.add('agent')}catch(e){}</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -207,6 +223,32 @@ article .flow ol { list-style: none; margin: 0; padding: 0; display: grid; grid-
 .post-figure { margin: .6rem 0; display: grid; gap: .6rem; }
 .post-figure img { display: block; width: 100%; max-width: 640px; height: auto; margin: 0 auto; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
 .post-figure figcaption { font-size: .85rem; color: var(--muted); text-align: center; }
+
+/* Interruptor Humano / Agente */
+.mode { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; font-size: .78rem; line-height: 1; align-self: center; }
+/* En pantallas anchas va en la esquina, fuera de la columna; si no, junto al nombre y el menú debajo */
+@media (min-width: 1040px) {
+  header.top { position: relative; }
+  header.top .mode { position: absolute; top: 1.85rem; right: 1.5rem; }
+}
+@media (max-width: 1039px) {
+  header.top .mode { order: 1; margin-left: auto; }
+  header.top nav { order: 2; width: 100%; }
+}
+.mode a { padding: .3rem .5rem; color: var(--muted); text-decoration: none; }
+.mode a + a { border-left: 1px solid var(--line); }
+.mode a[aria-current="true"] { background: var(--ink); color: var(--bg); }
+.mode a:not([aria-current="true"]):hover { color: var(--accent); }
+.agent main:not(.agent-view) { display: none; }
+.agent-view section { padding-block: 2rem 3rem; }
+.agent-bar { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; justify-content: space-between; font-size: .9rem; color: var(--muted); }
+.agent-bar button { font: inherit; font-size: .85rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: .35rem .7rem; cursor: pointer; }
+.agent-bar button:hover { border-color: var(--accent); color: var(--accent); }
+.agent-view pre { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1.1rem 1.2rem; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .82rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* Reservar una reunión */
+.btn.ghost.out::after { content: "↗\FE0E"; }
+.post-cta { margin-top: 1.5rem; padding: 1.1rem 1.2rem; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; display: grid; gap: .8rem; }
 </style>
 </head>
 <body>
@@ -220,6 +262,7 @@ article .flow ol { list-style: none; margin: 0; padding: 0; display: grid; grid-
       <a href="../../#contacto">Contact</a>
       <span class="langs" aria-label="Idioma / Language / Sprache"><a href="../../../blog/ia-acelera/" hreflang="es" lang="es">ES</a><a href="../../../en/blog/ia-acelera/" hreflang="en" lang="en" aria-current="true">EN</a><a href="../../../de/blog/ia-acelera/" hreflang="de" lang="de">DE</a></span>
     </nav>
+    <span class="mode" role="group" aria-label="Page version" data-note="This is the version for AI agents: the same content in Markdown, without design." data-copy="Copy" data-copied="Copied"><a href="./" data-mode="humano" aria-current="true">Human</a><a href="index.html.md" data-mode="agente" type="text/markdown">Agent</a></span>
   </div>
 </header>
 
@@ -322,6 +365,65 @@ document.querySelectorAll('.langs a').forEach(function (a) {
     });
     if (empty) empty.hidden = shown > 0;
   });
+})();
+
+// Interruptor "Humano / Agente": muestra la misma página en Markdown (index.html.md), para leerla o
+// copiarla a una IA. La elección se recuerda al cambiar de página.
+(function () {
+  var sw = document.querySelector('.mode');
+  var main = document.querySelector('main');
+  if (!sw || !main || !window.fetch) return;
+  var root = document.documentElement;
+  var agentLink = sw.querySelector('[data-mode="agente"]');
+  var view = null;
+
+  function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function linkify(s) {
+    return esc(s).replace(/https?:\/\/[^\s)<]+/g, function (u) { return '<a href="' + u + '">' + u + '</a>'; });
+  }
+  function mark(agent) {
+    sw.querySelectorAll('a').forEach(function (a) {
+      if ((a.dataset.mode === 'agente') === agent) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  function human() {
+    root.classList.remove('agent');
+    if (view) view.hidden = true;
+    mark(false);
+  }
+  function agent() {
+    root.classList.add('agent');
+    mark(true);
+    if (view) { view.hidden = false; return; }
+    fetch(agentLink.getAttribute('href'))
+      .then(function (r) { if (!r.ok) throw r; return r.text(); })
+      .then(function (md) {
+        view = document.createElement('main');
+        view.className = 'agent-view';
+        view.innerHTML = '<section><div class="wrap"><div class="agent-bar"><span>' + esc(sw.dataset.note) +
+          '</span><button type="button">' + esc(sw.dataset.copy) + '</button></div><pre></pre></div></section>';
+        view.querySelector('pre').innerHTML = linkify(md);
+        var btn = view.querySelector('button');
+        btn.addEventListener('click', function () {
+          navigator.clipboard.writeText(md).then(function () {
+            btn.textContent = sw.dataset.copied;
+            setTimeout(function () { btn.textContent = sw.dataset.copy; }, 1600);
+          });
+        });
+        main.after(view);
+      })
+      .catch(function () { human(); });
+  }
+  sw.addEventListener('click', function (e) {
+    var a = e.target.closest('a[data-mode]');
+    if (!a) return;
+    e.preventDefault();
+    var isAgent = a.dataset.mode === 'agente';
+    try { localStorage.setItem('modo', isAgent ? 'agente' : 'humano'); } catch (err) {}
+    if (isAgent) agent(); else human();
+  });
+  if (root.classList.contains('agent')) agent();
 })();
 </script>
 <script data-goatcounter="https://luisarevalo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
