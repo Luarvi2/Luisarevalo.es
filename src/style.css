@@ -178,3 +178,29 @@ article .flow ol { list-style: none; margin: 0; padding: 0; display: grid; grid-
 .post-figure { margin: .6rem 0; display: grid; gap: .6rem; }
 .post-figure img { display: block; width: 100%; max-width: 640px; height: auto; margin: 0 auto; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
 .post-figure figcaption { font-size: .85rem; color: var(--muted); text-align: center; }
+
+/* Interruptor Humano / Agente */
+.mode { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; font-size: .78rem; line-height: 1; align-self: center; }
+/* En pantallas anchas va en la esquina, fuera de la columna; si no, junto al nombre y el menú debajo */
+@media (min-width: 1040px) {
+  header.top { position: relative; }
+  header.top .mode { position: absolute; top: 1.85rem; right: 1.5rem; }
+}
+@media (max-width: 1039px) {
+  header.top .mode { order: 1; margin-left: auto; }
+  header.top nav { order: 2; width: 100%; }
+}
+.mode a { padding: .3rem .5rem; color: var(--muted); text-decoration: none; }
+.mode a + a { border-left: 1px solid var(--line); }
+.mode a[aria-current="true"] { background: var(--ink); color: var(--bg); }
+.mode a:not([aria-current="true"]):hover { color: var(--accent); }
+.agent main:not(.agent-view) { display: none; }
+.agent-view section { padding-block: 2rem 3rem; }
+.agent-bar { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; justify-content: space-between; font-size: .9rem; color: var(--muted); }
+.agent-bar button { font: inherit; font-size: .85rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: .35rem .7rem; cursor: pointer; }
+.agent-bar button:hover { border-color: var(--accent); color: var(--accent); }
+.agent-view pre { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1.1rem 1.2rem; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .82rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* Reservar una reunión */
+.btn.ghost.out::after { content: "↗\FE0E"; }
+.post-cta { margin-top: 1.5rem; padding: 1.1rem 1.2rem; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; display: grid; gap: .8rem; }

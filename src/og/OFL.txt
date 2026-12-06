@@ -1,0 +1,3 @@
+Instrument Sans: Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans).
+Licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+Se usa solo para generar las imágenes para redes sociales (og.py).
