@@ -23,6 +23,7 @@ LINKEDIN = "https://www.linkedin.com/in/luisarevalo-"
 BOOKING_URL = os.environ.get("BOOKING_URL", "")
 # Temas del blog. Cada artículo lista sus temas en meta.json ("tags": [...]).
 TAGS = {
+    "defensa":       {"es": "Defensa", "en": "Defence", "de": "Verteidigung"},
     "liderazgo":     {"es": "Liderazgo", "en": "Leadership", "de": "Führung"},
     "productividad": {"es": "Productividad", "en": "Productivity", "de": "Produktivität"},
     "agentes":       {"es": "Agentes de IA", "en": "AI agents", "de": "KI-Agenten"},
@@ -64,8 +65,8 @@ LANG_REDIRECT = """<script>
 FONTS = "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap"
 LANGS = {
     "es": {"dir": "", "label": "ES",
-           "title": "Luis Arévalo · IA, operaciones y aviones",
-           "desc": "Ingeniero aeroespacial en Madrid. Escribo sobre lo que aprendo usando la IA para trabajar mejor.",
+           "title": "Luis Arévalo · Defensa, programas e IA",
+           "desc": "Ingeniero aeroespacial entre Madrid y Múnich. Escribo sobre programas de defensa, cómo se mueve la industria europea y lo que la IA está cambiando en ella.",
            "back": "← Volver al blog", "new": "Nuevo", "latest": "Nuevo en el blog",
            "months": ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"],
            "months_long": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -76,13 +77,13 @@ LANGS = {
            "agent_note": "Esta es la versión para agentes de IA: el mismo contenido en Markdown, sin diseño.",
            "copy": "Copiar", "copied": "Copiado",
            "book": "Reservar una reunión",
-           "contact": 'Si algo de lo que escribo te sirve o quieres comentar una idea, escríbeme por LinkedIn. Respondo a todo el mundo.',
-           "contact_book": 'Si algo de lo que escribo te sirve o quieres comentar una idea, reserva una reunión conmigo o escríbeme por LinkedIn. Respondo a todo el mundo.',
+           "contact": 'Si trabajas en defensa, algo de lo que escribo te sirve o quieres comentar una idea, escríbeme por LinkedIn. Respondo a todo el mundo.',
+           "contact_book": 'Si trabajas en defensa, algo de lo que escribo te sirve o quieres comentar una idea, reserva una reunión conmigo o escríbeme por LinkedIn. Respondo a todo el mundo.',
            "write_me": 'Escribirme en LinkedIn',
            "cta": "¿Quieres comentar este artículo o ver cómo aplicarlo en tu equipo? Hablemos."},
     "en": {"dir": "en/", "label": "EN",
-           "title": "Luis Arévalo · AI, operations and planes",
-           "desc": "Aerospace engineer in Madrid. I write about what I learn using AI to work better.",
+           "title": "Luis Arévalo · Defence, programmes and AI",
+           "desc": "Aerospace engineer between Madrid and Munich. I write about defence programmes, how European industry is moving and what AI is changing in it.",
            "back": "← Back to the blog", "new": "New", "latest": "New on the blog",
            "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
            "months_long": ["January", "February", "March", "April", "May", "June", "July", "August",
@@ -93,13 +94,13 @@ LANGS = {
            "agent_note": "This is the version for AI agents: the same content in Markdown, without design.",
            "copy": "Copy", "copied": "Copied",
            "book": "Book a meeting",
-           "contact": 'If something I write helps you, or you want to discuss an idea, message me on LinkedIn. I reply to everyone.',
-           "contact_book": 'If something I write helps you, or you want to discuss an idea, book a meeting with me or message me on LinkedIn. I reply to everyone.',
+           "contact": 'If you work in defence, something I write helps you, or you want to discuss an idea, message me on LinkedIn. I reply to everyone.',
+           "contact_book": 'If you work in defence, something I write helps you, or you want to discuss an idea, book a meeting with me or message me on LinkedIn. I reply to everyone.',
            "write_me": 'Message me on LinkedIn',
            "cta": "Want to discuss this article or see how to apply it in your team? Let's talk."},
     "de": {"dir": "de/", "label": "DE",
-           "title": "Luis Arévalo · KI, Operations und Flugzeuge",
-           "desc": "Luft- und Raumfahrtingenieur in Madrid. Ich schreibe darüber, was ich lerne, wenn ich KI nutze, um besser zu arbeiten.",
+           "title": "Luis Arévalo · Verteidigung, Programme und KI",
+           "desc": "Luft- und Raumfahrtingenieur zwischen Madrid und München. Ich schreibe über Verteidigungsprogramme, wie sich die europäische Industrie bewegt und was KI darin verändert.",
            "back": "← Zurück zum Blog", "new": "Neu", "latest": "Neu im Blog",
            "months": ["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sept.", "Okt.", "Nov.", "Dez."],
            "months_long": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
@@ -110,8 +111,8 @@ LANGS = {
            "agent_note": "Das ist die Version für KI-Agenten: derselbe Inhalt als Markdown, ohne Design.",
            "copy": "Kopieren", "copied": "Kopiert",
            "book": "Termin buchen",
-           "contact": 'Wenn dir etwas, das ich schreibe, weiterhilft oder du eine Idee besprechen möchtest, schreib mir auf LinkedIn. Ich antworte allen.',
-           "contact_book": 'Wenn dir etwas, das ich schreibe, weiterhilft oder du eine Idee besprechen möchtest, buch einen Termin mit mir oder schreib mir auf LinkedIn. Ich antworte allen.',
+           "contact": 'Wenn du in der Verteidigung arbeitest, dir etwas, das ich schreibe, weiterhilft oder du eine Idee besprechen möchtest, schreib mir auf LinkedIn. Ich antworte allen.',
+           "contact_book": 'Wenn du in der Verteidigung arbeitest, dir etwas, das ich schreibe, weiterhilft oder du eine Idee besprechen möchtest, buch einen Termin mit mir oder schreib mir auf LinkedIn. Ich antworte allen.',
            "write_me": 'Schreib mir auf LinkedIn',
            "cta": "Möchtest du über diesen Artikel sprechen oder sehen, wie du ihn in deinem Team anwendest? Lass uns reden."},
 }
@@ -228,7 +229,7 @@ def og_image(code, slug=None):
 
 def person():
     return {"@type": "Person", "name": "Luis Arévalo", "url": f"{SITE}/", "image": f"{SITE}/foto-luis.jpg",
-            "jobTitle": "Aerospace engineer", "sameAs": [LINKEDIN], "knowsLanguage": ["es", "en", "de"]}
+            "jobTitle": "Aerospace engineer", "knowsAbout": ["Defence programmes", "European defence industry", "Artificial intelligence", "Aviation"], "sameAs": [LINKEDIN], "knowsLanguage": ["es", "en", "de"]}
 
 
 def json_ld(data):
@@ -426,8 +427,9 @@ def llms_txt(posts):
     """Resumen de la web para agentes (https://llmstxt.org), con enlaces a la versión Markdown."""
     en = LANGS["en"]
     out = ["# Luis Arévalo", "",
-           "> Aerospace engineer with an MBA (Madrid – Munich). Luis writes about what he learns using AI to work better: "
-           "AI in daily work, operations and teams, digital transformation and aviation. The site is in Spanish, English and German.", "",
+           "> Aerospace engineer with an MBA (Madrid – Munich) who worked on the Tornado and Eurofighter programmes. Luis writes about "
+           "European defence programmes, how the defence industry is moving and what AI is changing in it, plus AI in operations and teams. "
+           "Only public sources are used. The site is in Spanish, English and German.", "",
            "Every page has a Markdown version at the same URL plus `index.html.md`. Articles are written by Luis Arévalo.", "",
            "## Home", ""]
     for code, L in LANGS.items():
