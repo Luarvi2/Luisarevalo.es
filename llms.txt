@@ -1,14 +1,14 @@
 # Luis Arévalo
 
-> Aerospace engineer with an MBA (Madrid – Munich) who worked on the Tornado and Eurofighter programmes. Luis writes about European defence programmes, how the defence industry is moving and what AI is changing in it, plus AI in operations and teams. Only public sources are used. The site is in Spanish, English and German.
+> Aerospace engineer with an MBA (Madrid – Munich) who worked on the Tornado and Eurofighter programmes. Luis writes about defence and aviation, especially aircraft maintenance (MRO), European defence programmes and industry, and what AI is changing in them, plus AI in operations and teams. Only public sources are used. The site is in Spanish, English and German.
 
 Every page has a Markdown version at the same URL plus `index.html.md`. Articles are written by Luis Arévalo.
 
 ## Home
 
-- [Luis Arévalo · Defensa, programas e IA](https://luisarevalo.es/index.html.md): Ingeniero aeroespacial entre Madrid y Múnich. Escribo sobre programas de defensa, cómo se mueve la industria europea y lo que la IA está cambiando en ella.
-- [Luis Arévalo · Defence, programmes and AI](https://luisarevalo.es/en/index.html.md): Aerospace engineer between Madrid and Munich. I write about defence programmes, how European industry is moving and what AI is changing in it.
-- [Luis Arévalo · Verteidigung, Programme und KI](https://luisarevalo.es/de/index.html.md): Luft- und Raumfahrtingenieur zwischen Madrid und München. Ich schreibe über Verteidigungsprogramme, wie sich die europäische Industrie bewegt und was KI darin verändert.
+- [Luis Arévalo · Defensa, aviación e IA](https://luisarevalo.es/index.html.md): Ingeniero aeroespacial entre Madrid y Múnich. Escribo sobre defensa y aviación, en especial el mantenimiento (MRO), cómo se mueve la industria europea y lo que la IA está cambiando en ella.
+- [Luis Arévalo · Defence, aviation and AI](https://luisarevalo.es/en/index.html.md): Aerospace engineer between Madrid and Munich. I write about defence and aviation, especially maintenance (MRO), how European industry is moving and what AI is changing in it.
+- [Luis Arévalo · Verteidigung, Luftfahrt und KI](https://luisarevalo.es/de/index.html.md): Luft- und Raumfahrtingenieur zwischen Madrid und München. Ich schreibe über Verteidigung und Luftfahrt, besonders die Instandhaltung (MRO), wie sich die europäische Industrie bewegt und was KI darin verändert.
 
 ## Blog (Español)
 
