@@ -14,7 +14,7 @@ Schon als Kind wollte ich verstehen, wie Dinge funktionieren. Angefangen hat es 
 
 [Mein LinkedIn](https://www.linkedin.com/in/luisarevalo-) [Zum Blog](https://luisarevalo.es/de/#blog)
 
-**Neu im Blog · Samstag 05/12:** [Der Prozess, den du zu haben glaubst, und der, den du wirklich hast](https://luisarevalo.es/de/blog/process-mining/)
+**Neu im Blog · Montag 21/12:** [Mehr Geld für Verteidigung reicht nicht: Es fehlen Hände](https://luisarevalo.es/de/blog/safe-talento/)
 
 Über mich
 
@@ -102,6 +102,7 @@ Blog
 
 ## Verteidigung, Luftfahrt und KI
 
+- **[Mehr Geld für Verteidigung reicht nicht: Es fehlen Hände](https://luisarevalo.es/de/blog/safe-talento/)** (21. Dez. 2026): Europa hat inzwischen über 141 Milliarden Euro an SAFE-Krediten verteilt, und Spanien hat seinen Anteil. Der Engpass ist nicht mehr das Geld, sondern die Menschen. Warum KI Teil der Antwort ist, und zwei konkrete Anwendungsfälle, um die Entwicklung zu beschleunigen. _Verteidigung · Teams · Produktivität · Prognosen_
 - **[Der Prozess, den du zu haben glaubst, und der, den du wirklich hast](https://luisarevalo.es/de/blog/process-mining/)** (5. Dez. 2026): Dein Prozess hat ein Diagramm und Dutzende Varianten. Mit Process Mining siehst du sie alle und damit das Geld, das in Nacharbeit und vor allem im Warten verloren geht. Ein Beispiel aus der Luftfahrt-Instandhaltung und was die KI beiträgt. _Daten und Messung · Luftfahrt und MRO · Produktivität_
 - **[Weißt du wirklich, was dir die KI gebracht hat?](https://luisarevalo.es/de/blog/medir-impacto/)** (21. Nov. 2026): Ein Vorher-nachher-Vergleich reicht nicht, und selbst ein sauberer A/B-Test erzählt nicht die ganze Geschichte. Drei Fallen, die ich beim Messen der Wirkung von KI-Werkzeugen gesehen habe. _Daten und Messung · Führung · Produktivität_
 - **[KI in der Instandhaltung: Die Antwort steht schon da](https://luisarevalo.es/de/blog/ia-mro/)** (19. Nov. 2026): In der Luftfahrt-Instandhaltung (MRO) steckt der Hinweis auf den nächsten Ausfall meist in Tausenden Freitext-Berichten, die niemand gelesen hat. Wie man KI zu diesen Daten bringt, auch wenn sie in abgeschotteten Netzen liegen, und was sich für das Geschäft ändern kann. _Luftfahrt und MRO · Sicherheit · Produktivität_
@@ -114,7 +115,6 @@ Blog
 - **[Beschäftigt sein ist kein Verdienst mehr](https://luisarevalo.es/de/blog/ocupados/)** (22. Okt. 2026): Ein Kontakt, der in der KI arbeitet, meint, dass beschäftigte Menschen die großen Verlierer dieser Ära sein werden. Ich stimme zu, und das erwarte ich für die nächsten Monate. _Führung · Produktivität · Prognosen_
 - **Ein Kampfflugzeug 40 Jahre in der Luft halten** (Demnächst): Warum der größte Teil der Kosten eines Militärflugzeugs erst nach dem Kauf entsteht, und was Daten und KI tun können, damit es einsatzbereit ist, wenn man es braucht. _(Idee)_
 - **Was Europas Kampfflugzeug der Zukunft lehrt** (Demnächst): Was mit FCAS passiert ist und was es über Programme sagt, bei denen sich mehrere Länder einigen müssen. _(Idee)_
-- **SAFE: Woher das Geld für Europas Verteidigung kommt** (Demnächst): Wie die EU-Verteidigungskredite funktionieren und was sie für die spanische und deutsche Industrie bedeuten können. _(Idee)_
 - **Warum ein Verteidigungsprogramm 20 Jahre dauert** (Demnächst): Von der ersten Anforderung bis zum letzten Flugzeug im Dienst, erklärt von jemandem, der es von innen erlebt hat. _(Idee)_
 
 Kontakt

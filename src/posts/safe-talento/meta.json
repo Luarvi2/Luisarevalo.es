@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-21",
+  "tags": ["defensa", "equipos", "productividad", "futuro"],
+  "es": {
+    "title": "Más dinero para la defensa no basta: faltan manos",
+    "desc": "Europa ya ha repartido más de 141.000 millones en préstamos SAFE y España tiene los suyos. El cuello de botella ya no es el dinero, son las personas. Por qué la IA es parte de la respuesta y dos casos concretos para acelerar el desarrollo.",
+    "read": "6 min de lectura"
+  },
+  "en": {
+    "title": "More money for defence isn't enough: we're short of hands",
+    "desc": "Europe has now allocated over €141 billion in SAFE loans, and Spain has its share. The bottleneck is no longer money, it's people. Why AI is part of the answer, and two concrete use cases to speed up development.",
+    "read": "6 min read"
+  },
+  "de": {
+    "title": "Mehr Geld für Verteidigung reicht nicht: Es fehlen Hände",
+    "desc": "Europa hat inzwischen über 141 Milliarden Euro an SAFE-Krediten verteilt, und Spanien hat seinen Anteil. Der Engpass ist nicht mehr das Geld, sondern die Menschen. Warum KI Teil der Antwort ist, und zwei konkrete Anwendungsfälle, um die Entwicklung zu beschleunigen.",
+    "read": "6 Min. Lesezeit"
+  }
+}

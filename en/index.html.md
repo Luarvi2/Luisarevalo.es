@@ -14,7 +14,7 @@ Ever since I was a kid I've loved understanding how things work. I started with 
 
 [My LinkedIn](https://www.linkedin.com/in/luisarevalo-) [Read the blog](https://luisarevalo.es/en/#blog)
 
-**New on the blog · Saturday 05/12:** [The process you think you have and the one you really have](https://luisarevalo.es/en/blog/process-mining/)
+**New on the blog · Monday 21/12:** [More money for defence isn't enough: we're short of hands](https://luisarevalo.es/en/blog/safe-talento/)
 
 About me
 
@@ -102,6 +102,7 @@ Blog
 
 ## Defence, aviation and AI
 
+- **[More money for defence isn't enough: we're short of hands](https://luisarevalo.es/en/blog/safe-talento/)** (21 Dec 2026): Europe has now allocated over €141 billion in SAFE loans, and Spain has its share. The bottleneck is no longer money, it's people. Why AI is part of the answer, and two concrete use cases to speed up development. _Defence · Teams · Productivity · Predictions_
 - **[The process you think you have and the one you really have](https://luisarevalo.es/en/blog/process-mining/)** (5 Dec 2026): Your process has one diagram and dozens of variants. Process mining shows them all, and with them the money lost to rework and, above all, to waiting. An aircraft maintenance example and what AI adds. _Data and measurement · Aviation and MRO · Productivity_
 - **[Do you really know what AI has done for you?](https://luisarevalo.es/en/blog/medir-impacto/)** (21 Nov 2026): Comparing before and after is not enough, and even a clean A/B test does not tell the whole story. Three traps I have seen when measuring the impact of AI tools. _Data and measurement · Leadership · Productivity_
 - **[AI in maintenance: the answer is already written](https://luisarevalo.es/en/blog/ia-mro/)** (19 Nov 2026): In aircraft maintenance (MRO), the clue to the next failure usually sits in thousands of free-text reports nobody has read. How to bring AI to that data even when it lives on isolated networks, and what it can change for the business. _Aviation and MRO · Safety · Productivity_
@@ -114,7 +115,6 @@ Blog
 - **[Being busy is no longer a badge of honour](https://luisarevalo.es/en/blog/ocupados/)** (22 Oct 2026): Someone I know who works in AI argues that busy people will be the biggest losers of this era. I agree, and this is what I think will happen in the coming months. _Leadership · Productivity · Predictions_
 - **Keeping a fighter jet flying for 40 years** (Coming soon): Why most of a military aircraft's cost comes after it is bought, and what data and AI can do so it is ready when it is needed. _(Idea)_
 - **What Europe's future fighter teaches us** (Coming soon): What has happened with FCAS, and what it says about programmes where several countries have to agree. _(Idea)_
-- **SAFE: where Europe's defence money comes from** (Coming soon): How the EU's defence loans work and what they could mean for the Spanish and German industry. _(Idea)_
 - **Why a defence programme takes 20 years** (Coming soon): From the first requirement to the last aircraft in service, explained by someone who has lived it from the inside. _(Idea)_
 
 Contact
