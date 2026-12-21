@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://luisarevalo.es/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://luisarevalo.es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://luisarevalo.es/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://luisarevalo.es/de/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://luisarevalo.es/en/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://luisarevalo.es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://luisarevalo.es/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://luisarevalo.es/de/"/>
@@ -18,11 +18,35 @@
   </url>
   <url>
     <loc>https://luisarevalo.es/de/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://luisarevalo.es/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://luisarevalo.es/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://luisarevalo.es/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://luisarevalo.es/en/"/>
+  </url>
+  <url>
+    <loc>https://luisarevalo.es/blog/safe-talento/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://luisarevalo.es/blog/safe-talento/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://luisarevalo.es/en/blog/safe-talento/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://luisarevalo.es/de/blog/safe-talento/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://luisarevalo.es/en/blog/safe-talento/"/>
+  </url>
+  <url>
+    <loc>https://luisarevalo.es/en/blog/safe-talento/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://luisarevalo.es/blog/safe-talento/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://luisarevalo.es/en/blog/safe-talento/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://luisarevalo.es/de/blog/safe-talento/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://luisarevalo.es/en/blog/safe-talento/"/>
+  </url>
+  <url>
+    <loc>https://luisarevalo.es/de/blog/safe-talento/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://luisarevalo.es/blog/safe-talento/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://luisarevalo.es/en/blog/safe-talento/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://luisarevalo.es/de/blog/safe-talento/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://luisarevalo.es/en/blog/safe-talento/"/>
   </url>
   <url>
     <loc>https://luisarevalo.es/blog/process-mining/</loc>

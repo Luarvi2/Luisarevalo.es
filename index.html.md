@@ -14,7 +14,7 @@ Desde pequeño me gusta entender cómo funcionan las cosas. Empecé con aviones 
 
 [Mi LinkedIn](https://www.linkedin.com/in/luisarevalo-) [Leer el blog](https://luisarevalo.es/#blog)
 
-**Nuevo en el blog · Sábado 05/12:** [El proceso que crees tener y el que de verdad tienes](https://luisarevalo.es/blog/process-mining/)
+**Nuevo en el blog · Lunes 21/12:** [Más dinero para la defensa no basta: faltan manos](https://luisarevalo.es/blog/safe-talento/)
 
 Sobre mí
 
@@ -102,6 +102,7 @@ Blog
 
 ## Defensa, aviación e IA
 
+- **[Más dinero para la defensa no basta: faltan manos](https://luisarevalo.es/blog/safe-talento/)** (21 dic 2026): Europa ya ha repartido más de 141.000 millones en préstamos SAFE y España tiene los suyos. El cuello de botella ya no es el dinero, son las personas. Por qué la IA es parte de la respuesta y dos casos concretos para acelerar el desarrollo. _Defensa · Equipos · Productividad · Previsiones_
 - **[El proceso que crees tener y el que de verdad tienes](https://luisarevalo.es/blog/process-mining/)** (5 dic 2026): Tu proceso tiene un diagrama y decenas de variantes. Con process mining se ven todas, y con ellas el dinero que se pierde en retrabajos y, sobre todo, en esperas. Un ejemplo de mantenimiento aeronáutico y lo que añade la IA. _Datos y medición · Aviación y MRO · Productividad_
 - **[¿De verdad sabes cuánto te ha aportado la IA?](https://luisarevalo.es/blog/medir-impacto/)** (21 nov 2026): Comparar el antes y el después no basta, y un test A/B bien hecho tampoco cuenta toda la historia. Tres trampas que he visto al medir el impacto de las herramientas de IA. _Datos y medición · Liderazgo · Productividad_
 - **[La IA en el mantenimiento: la respuesta ya está escrita](https://luisarevalo.es/blog/ia-mro/)** (19 nov 2026): En mantenimiento aeronáutico (MRO), la pista del próximo fallo suele estar en miles de partes de texto libre que nadie ha leído. Cómo llevar la IA a esos datos aunque vivan en redes aisladas, y lo que puede cambiar para el negocio. _Aviación y MRO · Seguridad · Productividad_
@@ -114,7 +115,6 @@ Blog
 - **[Estar ocupado ya no es un mérito](https://luisarevalo.es/blog/ocupados/)** (22 oct 2026): Un contacto que trabaja en IA dice que la gente ocupada será la gran perdedora de esta era. Estoy de acuerdo, y esto es lo que creo que pasará en los próximos meses. _Liderazgo · Productividad · Previsiones_
 - **Mantener un caza durante 40 años** (Próximamente): Por qué la mayor parte del coste de un avión militar llega después de comprarlo, y qué pueden hacer los datos y la IA para que esté listo cuando hace falta. _(Idea)_
 - **Qué enseña el caza europeo del futuro** (Próximamente): Lo que ha pasado con el FCAS y lo que dice sobre los programas en los que varios países tienen que ponerse de acuerdo. _(Idea)_
-- **SAFE: de dónde sale el dinero de la defensa europea** (Próximamente): Cómo funcionan los préstamos de la UE para defensa y qué pueden significar para la industria española y alemana. _(Idea)_
 - **Por qué un programa de defensa tarda 20 años** (Próximamente): Del primer requisito al último avión en servicio, explicado por alguien que lo ha vivido desde dentro. _(Idea)_
 
 Contacto
