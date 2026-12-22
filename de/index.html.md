@@ -94,7 +94,7 @@ Neben meiner Arbeit bei Eurofighter habe ich den Executive MBA am IESE gemacht. 
 
 Vorstandsmitglied · Madrid und München
 
-Ich bin dabei, weil es mir am meisten Freude macht: Menschen aus der Branche zusammenzubringen, und zwar zwischen Spanien und Deutschland. Ich habe Treffen in Madrid und München mitorganisiert, etwa den AeroSpace Day mit Führungskräften von Airbus, Indra, Navantia, GMV und der ESA, und die Vorstellung des Hubs in München vor mehr als 140 Gästen, bei der ich zwei Gespräche moderiert habe.
+Ich bin dabei, weil es mir am meisten Freude macht: Menschen aus der Branche zusammenzubringen, und zwar zwischen Spanien und Deutschland. Ich habe den AeroSpace Day in Madrid mitorganisiert, mit Führungskräften von Airbus, Indra, Navantia, GMV und der ESA, und zwei Treffen in München, bei denen ich das Gespräch moderiert habe: die Vorstellung des Hubs vor mehr als 140 Gästen und ein Treffen zu Corporate Innovation.
 
 2025 — 2026
 

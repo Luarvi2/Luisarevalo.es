@@ -94,7 +94,7 @@ Mientras trabajaba en Eurofighter hice el Executive MBA en IESE. Quería entende
 
 Miembro de la Junta de Dirección · Madrid y Múnich
 
-Entré porque es lo que más disfruto: conectar a personas de la industria, y hacerlo entre España y Alemania. He coorganizado encuentros en Madrid y Múnich, como el AeroSpace Day, con directivos de Airbus, Indra, Navantia, GMV o la ESA, y la presentación del Hub en Múnich ante más de 140 personas, donde moderé dos conversaciones.
+Entré porque es lo que más disfruto: conectar a personas de la industria, y hacerlo entre España y Alemania. He coorganizado el AeroSpace Day de Madrid, con directivos de Airbus, Indra, Navantia, GMV o la ESA, y dos encuentros en Múnich donde moderé la conversación: la presentación del Hub, ante más de 140 personas, y otro sobre innovación corporativa.
 
 2025 — 2026
 
