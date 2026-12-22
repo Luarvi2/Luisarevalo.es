@@ -84,11 +84,17 @@ Aquí aprendí cómo se mueve un programa multinacional por dentro: varios país
 
 ### Mirar el negocio desde arriba
 
-IESE Business School · Executive MBA · Aeronautics & Space Hub
+IESE Business School · Executive MBA
 
 Mientras trabajaba en Eurofighter hice el Executive MBA en IESE. Quería entender las empresas con la misma profundidad con la que entendía un motor.
 
-De ahí nació también mi compromiso con el IESE Aeronautics & Space Hub, de cuya junta directiva formo parte. Colaboro en la preparación del AeroSpace Day, que el 10 de marzo de 2027 celebra su tercera edición en Madrid: trabajo en el programa y los ponentes, y hablo con empresas para sumarlas como patrocinadoras. Es ingeniería, negocio y relaciones en una misma mesa.
+2024 — 2026
+
+### Conectar la industria española y la alemana
+
+IESE Aeronautics & Space Hub · Junta de Dirección · Madrid y Múnich
+
+El MBA me dejó algo más: el IESE Aeronautics & Space Hub, que reúne a alumni y directivos de la aeronáutica, el espacio y la defensa. Desde su Junta de Dirección he coorganizado encuentros en Madrid y Múnich para acercar la industria española y la alemana. Por el AeroSpace Day de Madrid, en sus ediciones de 2024 y 2026, han pasado directivos de Airbus, Indra, Navantia, GMV, SENER, PLD Space, Aena, la ESA y la Agencia Espacial Española, entre otros. En Múnich presentamos el Hub ante más de 140 personas, y allí moderé dos conversaciones: una sobre nuevos negocios, sostenibilidad e IA en aviación, con directivos de Lilium y Lufthansa Group, y otra sobre innovación corporativa, con directivos de Airbus y Rivada Space Networks. Es lo que más disfruto: ingeniería, negocio y personas en la misma sala.
 
 2025 — 2026
 
