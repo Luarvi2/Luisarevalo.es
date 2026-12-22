@@ -94,7 +94,7 @@ Mientras trabajaba en Eurofighter hice el Executive MBA en IESE. Quería entende
 
 Miembro de la Junta de Dirección · Madrid y Múnich
 
-Entré en el Hub porque es justo lo que más disfruto: poner en contacto a ingenieros, empresas y directivos, y hacerlo entre España y Alemania, los dos países entre los que vivo y trabajo. El Hub reúne a alumni y directivos de la aeronáutica, el espacio y la defensa. Desde su Junta he coorganizado encuentros en Madrid y Múnich para acercar la industria española y la alemana. Por el AeroSpace Day de Madrid han pasado directivos de Airbus, Indra, Navantia, GMV, SENER, la ESA y la Agencia Espacial Española, entre otros. En Múnich presentamos el Hub ante más de 140 personas y moderé conversaciones con directivos de Lilium, Lufthansa Group, Airbus y Rivada Space Networks.
+Entré porque es lo que más disfruto: conectar a personas de la industria, y hacerlo entre España y Alemania. He coorganizado encuentros en Madrid y Múnich, como el AeroSpace Day, con directivos de Airbus, Indra, Navantia, GMV o la ESA, y la presentación del Hub en Múnich ante más de 140 personas, donde moderé dos conversaciones.
 
 2025 — 2026
 

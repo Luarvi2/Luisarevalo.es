@@ -94,7 +94,7 @@ While working at Eurofighter I did the Executive MBA at IESE. I wanted to unders
 
 Board member · Madrid and Munich
 
-I joined the Hub because it's exactly what I enjoy most: connecting engineers, companies and executives, and doing it between Spain and Germany, the two countries I live and work between. The Hub brings together alumni and executives from aeronautics, space and defence. As a board member I have co-organised meetings in Madrid and Munich to bring the Spanish and German industries closer. Executives from Airbus, Indra, Navantia, GMV, SENER, ESA and the Spanish Space Agency, among others, have taken part in AeroSpace Day in Madrid. In Munich we launched the Hub in front of more than 140 people, and I moderated conversations with executives from Lilium, Lufthansa Group, Airbus and Rivada Space Networks.
+I joined because it's what I enjoy most: connecting people across the industry, and doing it between Spain and Germany. I have co-organised meetings in Madrid and Munich, such as AeroSpace Day, with executives from Airbus, Indra, Navantia, GMV and ESA, and the Hub's launch in Munich in front of more than 140 people, where I moderated two conversations.
 
 2025 — 2026
 

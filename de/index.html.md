@@ -94,7 +94,7 @@ Neben meiner Arbeit bei Eurofighter habe ich den Executive MBA am IESE gemacht. 
 
 Vorstandsmitglied · Madrid und München
 
-Ich bin dem Hub beigetreten, weil er genau das ist, was mir am meisten Freude macht: Ingenieure, Unternehmen und Führungskräfte zusammenzubringen, und zwar zwischen Spanien und Deutschland, den beiden Ländern, zwischen denen ich lebe und arbeite. Der Hub bringt Alumni und Führungskräfte aus Luftfahrt, Raumfahrt und Verteidigung zusammen. Als Vorstandsmitglied habe ich Treffen in Madrid und München mitorganisiert, um die spanische und die deutsche Industrie näher zusammenzubringen. Beim AeroSpace Day in Madrid waren unter anderem Führungskräfte von Airbus, Indra, Navantia, GMV, SENER, der ESA und der spanischen Raumfahrtagentur dabei. In München haben wir den Hub vor mehr als 140 Gästen vorgestellt, und ich habe Gespräche mit Führungskräften von Lilium, der Lufthansa Group, Airbus und Rivada Space Networks moderiert.
+Ich bin dabei, weil es mir am meisten Freude macht: Menschen aus der Branche zusammenzubringen, und zwar zwischen Spanien und Deutschland. Ich habe Treffen in Madrid und München mitorganisiert, etwa den AeroSpace Day mit Führungskräften von Airbus, Indra, Navantia, GMV und der ESA, und die Vorstellung des Hubs in München vor mehr als 140 Gästen, bei der ich zwei Gespräche moderiert habe.
 
 2025 — 2026
 
