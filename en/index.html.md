@@ -80,13 +80,21 @@ MEWS Partners, Panavia and Eurofighter · Munich
 
 This is where I learned how a multinational programme moves from the inside: several partner nations, a NATO agency, contracts that last decades and decisions where every partner has a say. On the Tornado and Eurofighter programmes, alongside NATO, I drove digital tools in an environment where every document matters. We brought digital signatures to NATO's secure network and approvals became 60% faster. We rolled out software that saved 25 engineers 30% of their time. What meant most to me wasn't the numbers, but seeing colleagues spend that time on what really mattered to them.
 
-2023 — 2026
+2023 — 2025
 
 ### Seeing the business from above
 
-IESE Business School · Executive MBA · Aeronautics & Space Hub
+IESE Business School · Executive MBA
 
-While working at Eurofighter I did the Executive MBA at IESE (2023 — 2025). I wanted to understand companies as deeply as I understood an engine. From 2024 to 2026 I have been on the board of the IESE Aeronautics & Space Hub, which brings together alumni and executives from aeronautics, space and defence, and I have co-organised meetings in Madrid and Munich to bring the Spanish and German industries closer. Executives from Airbus, Indra, Navantia, GMV, SENER, ESA and the Spanish Space Agency, among others, have taken part in AeroSpace Day in Madrid. In Munich we launched the Hub in front of more than 140 people, and I moderated conversations with executives from Lilium, Lufthansa Group, Airbus and Rivada Space Networks.
+While working at Eurofighter I did the Executive MBA at IESE. I wanted to understand companies as deeply as I understood an engine.
+
+2024 — 2026
+
+#### IESE Aeronautics & Space Hub
+
+Board member · Madrid and Munich
+
+I joined the Hub because it's exactly what I enjoy most: connecting engineers, companies and executives, and doing it between Spain and Germany, the two countries I live and work between. The Hub brings together alumni and executives from aeronautics, space and defence. As a board member I have co-organised meetings in Madrid and Munich to bring the Spanish and German industries closer. Executives from Airbus, Indra, Navantia, GMV, SENER, ESA and the Spanish Space Agency, among others, have taken part in AeroSpace Day in Madrid. In Munich we launched the Hub in front of more than 140 people, and I moderated conversations with executives from Lilium, Lufthansa Group, Airbus and Rivada Space Networks.
 
 2025 — 2026
 

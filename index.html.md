@@ -80,13 +80,21 @@ MEWS Partners, Panavia y Eurofighter · Múnich
 
 Aquí aprendí cómo se mueve un programa multinacional por dentro: varios países socios, una agencia de la OTAN, contratos que duran décadas y decisiones en las que cada socio tiene voz. En los programas del Tornado y el Eurofighter, junto a la OTAN, impulsé herramientas digitales en un entorno donde cada papel cuenta. Llevamos la firma digital a la red segura de la OTAN y las aprobaciones pasaron a ser un 60 % más rápidas. Implantamos un software que ahorró un 30 % del tiempo a 25 ingenieros. Lo que más me llenó no fueron las cifras, sino ver a compañeros dedicando ese tiempo a lo que de verdad les importaba.
 
-2023 — 2026
+2023 — 2025
 
 ### Mirar el negocio desde arriba
 
-IESE Business School · Executive MBA · Aeronautics & Space Hub
+IESE Business School · Executive MBA
 
-Mientras trabajaba en Eurofighter hice el Executive MBA en IESE (2023 — 2025). Quería entender las empresas con la misma profundidad con la que entendía un motor. De 2024 a 2026 he formado parte de la Junta de Dirección del IESE Aeronautics & Space Hub, que reúne a alumni y directivos de la aeronáutica, el espacio y la defensa, y he coorganizado encuentros en Madrid y Múnich para acercar la industria española y la alemana. Por el AeroSpace Day de Madrid han pasado directivos de Airbus, Indra, Navantia, GMV, SENER, la ESA y la Agencia Espacial Española, entre otros. En Múnich presentamos el Hub ante más de 140 personas y moderé conversaciones con directivos de Lilium, Lufthansa Group, Airbus y Rivada Space Networks.
+Mientras trabajaba en Eurofighter hice el Executive MBA en IESE. Quería entender las empresas con la misma profundidad con la que entendía un motor.
+
+2024 — 2026
+
+#### IESE Aeronautics & Space Hub
+
+Miembro de la Junta de Dirección · Madrid y Múnich
+
+Entré en el Hub porque es justo lo que más disfruto: poner en contacto a ingenieros, empresas y directivos, y hacerlo entre España y Alemania, los dos países entre los que vivo y trabajo. El Hub reúne a alumni y directivos de la aeronáutica, el espacio y la defensa. Desde su Junta he coorganizado encuentros en Madrid y Múnich para acercar la industria española y la alemana. Por el AeroSpace Day de Madrid han pasado directivos de Airbus, Indra, Navantia, GMV, SENER, la ESA y la Agencia Espacial Española, entre otros. En Múnich presentamos el Hub ante más de 140 personas y moderé conversaciones con directivos de Lilium, Lufthansa Group, Airbus y Rivada Space Networks.
 
 2025 — 2026
 
