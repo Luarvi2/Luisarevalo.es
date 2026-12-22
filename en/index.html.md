@@ -90,11 +90,11 @@ While working at Eurofighter I did the Executive MBA at IESE. I wanted to unders
 
 2024 — 2026
 
-### Connecting the Spanish and German industries
+#### IESE Aeronautics & Space Hub
 
-IESE Aeronautics & Space Hub · Board of Directors · Madrid and Munich
+Board member · Madrid and Munich
 
-The MBA left me with something more: the IESE Aeronautics & Space Hub, which brings together alumni and executives from aeronautics, space and defence. As a member of its board I have co-organised meetings in Madrid and Munich to bring the Spanish and German industries closer. Executives from Airbus, Indra, Navantia, GMV, SENER, PLD Space, Aena, ESA and the Spanish Space Agency, among others, have taken part in the 2024 and 2026 editions of AeroSpace Day in Madrid. In Munich we launched the Hub in front of more than 140 people, and I moderated two conversations there: one on new business, sustainability and AI in aviation, with executives from Lilium and Lufthansa Group, and another on corporate innovation, with executives from Airbus and Rivada Space Networks. It's what I enjoy most: engineering, business and people in the same room.
+I joined because it's what I enjoy most: connecting people across the industry, and doing it between Spain and Germany. I have co-organised AeroSpace Day in Madrid, with executives from Airbus, Indra, Navantia, GMV and ESA, and two meetings in Munich where I moderated the conversation: the Hub's launch, in front of more than 140 people, and another on corporate innovation.
 
 2025 — 2026
 
