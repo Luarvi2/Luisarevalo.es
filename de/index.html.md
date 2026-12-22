@@ -84,9 +84,11 @@ Hier habe ich gelernt, wie sich ein multinationales Programm von innen bewegt: m
 
 ### Das Unternehmen von oben sehen
 
-IESE Business School · Executive MBA
+IESE Business School · Executive MBA · Aeronautics & Space Hub
 
 Neben meiner Arbeit bei Eurofighter habe ich den Executive MBA am IESE gemacht. Ich wollte Unternehmen so gut verstehen wie einen Motor.
+
+Daraus ist auch mein Engagement im IESE Aeronautics & Space Hub entstanden, dessen Vorstand ich angehöre. Ich bereite den AeroSpace Day mit vor, der am 10. März 2027 zum dritten Mal in Madrid stattfindet: Ich arbeite am Programm und an den Referenten mit und spreche mit Unternehmen, um sie als Sponsoren zu gewinnen. Das ist Ingenieurwesen, Geschäft und Beziehungen an einem Tisch.
 
 2025 — 2026
 
