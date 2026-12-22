@@ -24,7 +24,9 @@ De pequeño me fascinaban las máquinas. Los aviones, los motores, cualquier apa
 
 Con los ordenadores me pasó lo mismo. No me bastaba con usarlos: quería saber cómo pensaban y qué podía hacer con ellos. Y desde muy pronto tuve clara una idea que me sigue acompañando: la tecnología merece la pena cuando le hace la vida más fácil a alguien.
 
-Esa curiosidad me ha llevado de diseñar coches eléctricos a digitalizar programas de aviones de combate, y de ahí a montar desde cero una empresa nativa de IA. Hoy vuelvo a la defensa y la aviación, que son las máquinas más grandes y complejas que conozco: programas que duran décadas, varios países que tienen que ponerse de acuerdo y una industria que en Europa está cambiando muy deprisa. Me interesa sobre todo el mantenimiento, el MRO: un avión pasa en servicio mucho más tiempo del que tarda en diseñarse, y que esté disponible cuando hace falta depende de los hangares, los repuestos y los datos. Este sitio es mi cuaderno de taller: aquí cuento cómo funciona por dentro, siempre con fuentes públicas, y qué papel puede jugar la IA en ello.
+Esa curiosidad me ha llevado de diseñar coches eléctricos a digitalizar programas de aviones de combate, y de ahí a montar desde cero una empresa nativa de IA. Hoy vuelvo a la defensa y la aviación, que son las máquinas más grandes y complejas que conozco: programas que duran décadas, varios países que tienen que ponerse de acuerdo y una industria que en Europa está cambiando muy deprisa. Me interesa el punto donde se cruzan la ingeniería, el desarrollo de negocio y la digitalización, ya sea en programas, proveedores, MRO o desarrollo de negocio. En aviación y defensa, casi nada depende de un solo equipo: un avión sale adelante cuando ingenieros, clientes, proveedores y socios de varios países se ponen de acuerdo. Ahí es donde más disfruto: escuchando a cada parte, traduciendo entre lo técnico y el negocio, y haciendo que las decisiones avancen.
+
+Este sitio es mi cuaderno de taller: aquí cuento cómo funciona el sector por dentro, siempre con fuentes públicas, y qué papel puede jugar la IA en ello.
 
 - Programas de defensa
 - Aviación y MRO
@@ -49,8 +51,6 @@ Un Executive MBA en IESE y una startup que ayudé a fundar y a crecer hasta 25 p
 ### Aviación y MRO
 
 Soy ingeniero aeroespacial y me interesa sobre todo lo que pasa después de la entrega: mantenimiento, disponibilidad de la flota y datos. Sé llevar herramientas digitales e IA a entornos seguros, como la red de la OTAN.
-
-Busco puestos de **ventas y project management en defensa** y de **ventas y MRO en aviación**, entre España y Alemania.
 
 Mi camino
 
@@ -87,6 +87,14 @@ Aquí aprendí cómo se mueve un programa multinacional por dentro: varios país
 IESE Business School · Executive MBA
 
 Mientras trabajaba en Eurofighter hice el Executive MBA en IESE. Quería entender las empresas con la misma profundidad con la que entendía un motor.
+
+2024 — 2026
+
+### Conectar la industria española y la alemana
+
+IESE Aeronautics & Space Hub · Junta de Dirección · Madrid y Múnich
+
+El MBA me dejó algo más: el IESE Aeronautics & Space Hub, que reúne a alumni y directivos de la aeronáutica, el espacio y la defensa. Desde su Junta de Dirección he coorganizado encuentros en Madrid y Múnich para acercar la industria española y la alemana. Por el AeroSpace Day de Madrid, en sus ediciones de 2024 y 2026, han pasado directivos de Airbus, Indra, Navantia, GMV, SENER, PLD Space, Aena, la ESA y la Agencia Espacial Española, entre otros. En Múnich presentamos el Hub ante más de 140 personas, y allí moderé dos conversaciones: una sobre nuevos negocios, sostenibilidad e IA en aviación, con directivos de Lilium y Lufthansa Group, y otra sobre innovación corporativa, con directivos de Airbus y Rivada Space Networks. Es lo que más disfruto: ingeniería, negocio y personas en la misma sala.
 
 2025 — 2026
 

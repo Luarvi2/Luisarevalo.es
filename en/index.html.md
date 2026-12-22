@@ -24,7 +24,9 @@ As a kid I was fascinated by machines. Planes, engines, any gadget I could get m
 
 Computers were the same. Using them wasn't enough: I wanted to know how they thought and what I could make them do. Early on I picked up an idea that still guides me: technology is worth it when it makes someone's life easier.
 
-That curiosity has taken me from designing electric cars to digitalising fighter jet programmes, and from there to building an AI-native company from scratch. Today I'm going back to defence and aviation, the biggest and most complex machines I know: programmes that last decades, several countries that have to agree, and an industry that is changing very fast in Europe. What interests me most is maintenance, MRO: an aircraft spends far longer in service than it takes to design, and whether it is available when needed depends on hangars, spare parts and data. This site is my workshop notebook: I explain how it works from the inside, always with public sources, and what role AI can play in it.
+That curiosity has taken me from designing electric cars to digitalising fighter jet programmes, and from there to building an AI-native company from scratch. Today I'm going back to defence and aviation, the biggest and most complex machines I know: programmes that last decades, several countries that have to agree, and an industry that is changing very fast in Europe. What interests me is the point where engineering, business development and digitalisation meet, whether in programmes, suppliers, MRO or business development. In aviation and defence, almost nothing depends on a single team: an aircraft moves forward when engineers, customers, suppliers and partners from several countries agree. That is where I enjoy myself most: listening to each side, translating between the technical and the business, and getting decisions moving.
+
+This site is my workshop notebook: I explain how the sector works from the inside, always with public sources, and what role AI can play in it.
 
 - Defence programmes
 - Aviation and MRO
@@ -49,8 +51,6 @@ An Executive MBA at IESE and a startup I helped found and grow to 25 people and 
 ### Aviation and MRO
 
 I'm an aerospace engineer, and what interests me most is what happens after delivery: maintenance, fleet availability and data. I know how to bring digital tools and AI into secure environments such as NATO's network.
-
-I'm looking for roles in **sales and project management in defence** and in **sales and MRO in aviation**, between Spain and Germany.
 
 My path
 
@@ -87,6 +87,14 @@ This is where I learned how a multinational programme moves from the inside: sev
 IESE Business School · Executive MBA
 
 While working at Eurofighter I did the Executive MBA at IESE. I wanted to understand companies as deeply as I understood an engine.
+
+2024 — 2026
+
+### Connecting the Spanish and German industries
+
+IESE Aeronautics & Space Hub · Board of Directors · Madrid and Munich
+
+The MBA left me with something more: the IESE Aeronautics & Space Hub, which brings together alumni and executives from aeronautics, space and defence. As a member of its board I have co-organised meetings in Madrid and Munich to bring the Spanish and German industries closer. Executives from Airbus, Indra, Navantia, GMV, SENER, PLD Space, Aena, ESA and the Spanish Space Agency, among others, have taken part in the 2024 and 2026 editions of AeroSpace Day in Madrid. In Munich we launched the Hub in front of more than 140 people, and I moderated two conversations there: one on new business, sustainability and AI in aviation, with executives from Lilium and Lufthansa Group, and another on corporate innovation, with executives from Airbus and Rivada Space Networks. It's what I enjoy most: engineering, business and people in the same room.
 
 2025 — 2026
 
