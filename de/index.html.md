@@ -24,7 +24,9 @@ Als Kind haben mich Maschinen fasziniert. Flugzeuge, Motoren, jedes Gerät, das 
 
 Mit Computern war es genauso. Sie nur zu benutzen, reichte mir nicht: Ich wollte wissen, wie sie denken und was ich mit ihnen machen kann. Schon früh war mir eine Idee klar, die mich bis heute begleitet: Technik lohnt sich, wenn sie jemandem das Leben leichter macht.
 
-Diese Neugier hat mich von der Entwicklung von Elektroautos zur Digitalisierung von Kampfflugzeugprogrammen geführt, und von dort zum Aufbau eines KI-nativen Unternehmens von Grund auf. Heute kehre ich zur Verteidigung und Luftfahrt zurück, den größten und komplexesten Maschinen, die ich kenne: Programme, die Jahrzehnte dauern, mehrere Länder, die sich einigen müssen, und eine Industrie, die sich in Europa gerade sehr schnell verändert. Am meisten interessiert mich die Instandhaltung, MRO: Ein Flugzeug ist viel länger im Dienst, als seine Entwicklung dauert, und ob es einsatzbereit ist, wenn man es braucht, hängt von Hangars, Ersatzteilen und Daten ab. Diese Seite ist mein Werkstattheft: Hier erkläre ich, wie das alles von innen funktioniert, immer mit öffentlichen Quellen, und welche Rolle KI dabei spielen kann.
+Diese Neugier hat mich von der Entwicklung von Elektroautos zur Digitalisierung von Kampfflugzeugprogrammen geführt, und von dort zum Aufbau eines KI-nativen Unternehmens von Grund auf. Heute kehre ich zur Verteidigung und Luftfahrt zurück, den größten und komplexesten Maschinen, die ich kenne: Programme, die Jahrzehnte dauern, mehrere Länder, die sich einigen müssen, und eine Industrie, die sich in Europa gerade sehr schnell verändert. Mich interessiert die Schnittstelle von Ingenieurwesen, Geschäftsentwicklung und Digitalisierung, ob in Programmen, bei Lieferanten, im MRO oder im Business Development. In Luftfahrt und Verteidigung hängt fast nichts von einem einzigen Team ab: Ein Flugzeug kommt voran, wenn sich Ingenieure, Kunden, Lieferanten und Partner aus mehreren Ländern einigen. Genau dort bin ich am liebsten: jeder Seite zuhören, zwischen Technik und Geschäft übersetzen und Entscheidungen voranbringen.
+
+Diese Seite ist mein Werkstattheft: Hier erkläre ich, wie die Branche von innen funktioniert, immer mit öffentlichen Quellen, und welche Rolle KI dabei spielen kann.
 
 - Verteidigungsprogramme
 - Luftfahrt und MRO
@@ -49,8 +51,6 @@ Ein Executive MBA am IESE und ein Startup, das ich mitgegründet und auf 25 Pers
 ### Luftfahrt und MRO
 
 Ich bin Luft- und Raumfahrtingenieur und interessiere mich vor allem für das, was nach der Auslieferung passiert: Instandhaltung, Flottenverfügbarkeit und Daten. Ich weiß, wie man digitale Werkzeuge und KI in sichere Umgebungen bringt, etwa ins NATO-Netz.
-
-Ich suche Positionen in **Vertrieb und Projektmanagement in der Verteidigung** sowie in **Vertrieb und MRO in der Luftfahrt**, zwischen Spanien und Deutschland.
 
 Mein Weg
 
