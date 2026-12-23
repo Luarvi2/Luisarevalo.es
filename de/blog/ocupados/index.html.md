@@ -29,7 +29,7 @@ Sein Vorschlag ist deutlich: mindestens 30 % der internen Meetings absagen, den 
 
 Ich habe beide Welten erlebt, die er beschreibt. In den Programmen Tornado und Eurofighter habe ich in einer der am stärksten regulierten Organisationen überhaupt gearbeitet, in der jede Entscheidung durch viele Hände geht. Um die digitale Signatur ins sichere NATO-Netz zu bringen, mussten wir die Geschäftsführung überzeugen. Es hat sich gelohnt, denn Freigaben wurden 60 % schneller, aber ich habe gelernt, was es kostet, etwas Großes zu bewegen.
 
-Danach haben wir bei Laborai ein KI-natives Unternehmen von Grund auf aufgebaut. Dort war das Tempo ein anderes: Wir haben interne KI-Werkzeuge gebaut, die dem Team Routinearbeit abgenommen haben, damit es sich auf die Fälle konzentrieren konnte, die einen Menschen brauchten. Der Unterschied zwischen beiden Welten lag nicht im Talent der Menschen. Er lag in der Zeit, die sich jede Organisation zum Ausprobieren gönnte.
+Danach haben wir bei Laborai ein KI-natives Unternehmen wachsen lassen. Dort war das Tempo ein anderes: Wir haben interne KI-Werkzeuge gebaut, die dem Team Routinearbeit abgenommen haben, damit es sich auf die Fälle konzentrieren konnte, die einen Menschen brauchten. Der Unterschied zwischen beiden Welten lag nicht im Talent der Menschen. Er lag in der Zeit, die sich jede Organisation zum Ausprobieren gönnte.
 
 Deshalb hat mich nicht sein härtester Satz am meisten beschäftigt, sondern dieser: Wenn dein Team zu beschäftigt mit seiner normalen Arbeit ist, um mit KI zu experimentieren, lässt du es im Stich.
 

@@ -29,7 +29,7 @@ Su propuesta es directa: cancelar al menos un 30 % de las reuniones internas, da
 
 He vivido los dos mundos que describe. En los programas del Tornado y del Eurofighter trabajé en una de las organizaciones más reguladas que existen, donde cada decisión pasa por muchas manos. Para llevar la firma digital a la red segura de la OTAN hizo falta convencer al consejo de dirección. Mereció la pena, porque las aprobaciones pasaron a ser un 60 % más rápidas, pero aprendí lo que cuesta mover algo grande.
 
-Después, en Laborai, montamos desde cero una empresa nativa de IA. Allí el ritmo era otro: creábamos herramientas internas de IA para quitarle trabajo repetitivo al equipo y que pudiera dedicarse a los casos que necesitaban a una persona. La diferencia entre los dos mundos no estaba en el talento de la gente. Estaba en el tiempo que cada organización se permitía para probar cosas nuevas.
+Después, en Laborai, hicimos crecer una empresa nativa de IA. Allí el ritmo era otro: creábamos herramientas internas de IA para quitarle trabajo repetitivo al equipo y que pudiera dedicarse a los casos que necesitaban a una persona. La diferencia entre los dos mundos no estaba en el talento de la gente. Estaba en el tiempo que cada organización se permitía para probar cosas nuevas.
 
 Por eso la frase que más me ha hecho pensar no es la más dura, sino esta otra: si tu equipo está demasiado ocupado con su trabajo de siempre para experimentar con la IA, le estás fallando.
 

@@ -24,7 +24,7 @@ As a kid I was fascinated by machines. Planes, engines, any gadget I could get m
 
 Computers were the same. Using them wasn't enough: I wanted to know how they thought and what I could make them do. Early on I picked up an idea that still guides me: technology is worth it when it makes someone's life easier.
 
-That curiosity has taken me from designing electric cars to digitalising fighter jet programmes, and from there to building an AI-native company from scratch. Today I'm going back to defence and aviation, the biggest and most complex machines I know: programmes that last decades, several countries that have to agree, and an industry that is changing very fast in Europe. What interests me is the point where engineering, business development and digitalisation meet, whether in programmes, suppliers, MRO or business development. In aviation and defence, almost nothing depends on a single team: an aircraft moves forward when engineers, customers, suppliers and partners from several countries agree. That is where I enjoy myself most: listening to each side, translating between the technical and the business, and getting decisions moving.
+That curiosity has taken me from designing electric cars to digitalising fighter jet programmes, and from there to co-founding and scaling an AI-native company. Today I'm going back to defence and aviation, the biggest and most complex machines I know: programmes that last decades, several countries that have to agree, and an industry that is changing very fast in Europe. What interests me is the point where engineering, business development and digitalisation meet, whether in programmes, suppliers, MRO or business development. In aviation and defence, almost nothing depends on a single team: an aircraft moves forward when engineers, customers, suppliers and partners from several countries agree. That is where I enjoy myself most: listening to each side, translating between the technical and the business, and getting decisions moving.
 
 This site is my workshop notebook: I explain how the sector works from the inside, always with public sources, and what role AI can play in it.
 
@@ -46,7 +46,7 @@ I have worked inside multinational defence programmes, Tornado and Eurofighter, 
 
 ### Sales and business
 
-An Executive MBA at IESE and a startup I helped found and grow to 25 people and 120,000 clients in a year. I know how to turn a technical solution into something a customer understands, buys and keeps using.
+An Executive MBA at IESE and a startup I co-founded and helped grow from 200 to 120,000 clients in a year, with a team of 55 people. I know how to turn a technical solution into something a customer understands, buys and keeps using.
 
 ### Aviation and MRO
 
@@ -98,11 +98,11 @@ I joined because it's what I enjoy most: connecting people across the industry, 
 
 2025 — 2026
 
-### Building something from scratch with AI
+### Scaling a company with AI
 
 Laborai · AI-native fintech · Madrid
 
-I was founding COO of a startup that uses AI to advise people on their taxes and finances: 25 people and 120,000 clients in a year. It was my big AI workshop, and what I learned there is what I now want to bring to defence and aircraft maintenance.
+I joined as co-founder and COO of a startup that uses AI to advise people on their taxes and finances. In one year we went from 200 to 120,000 clients, with a team of 55 people. It was my big AI workshop, and what I learned there is what I now want to bring to defence and aircraft maintenance.
 
 Prefer the formal version, with every date and figure? It's on my [LinkedIn](https://www.linkedin.com/in/luisarevalo-).
 
