@@ -29,7 +29,7 @@ His playbook is blunt: cancel at least 30% of your internal meetings, give your 
 
 I've lived in both worlds he describes. On the Tornado and Eurofighter programmes I worked in one of the most regulated organisations there is, where every decision goes through many hands. Bringing digital signatures to NATO's secure network meant convincing the board. It was worth it, because approvals became 60% faster, but I learned what it takes to move something big.
 
-Later, at Laborai, we scaled an AI-native company. The pace there was different: we created internal AI tools to take repetitive work off the team so they could focus on the cases that needed a person. The difference between the two worlds wasn't the talent of the people. It was the time each organisation allowed itself to try new things.
+Later, at Laborai, we built an AI-native company from scratch. The pace there was different: we created internal AI tools to take repetitive work off the team so they could focus on the cases that needed a person. The difference between the two worlds wasn't the talent of the people. It was the time each organisation allowed itself to try new things.
 
 That's why the line that made me think most isn't the harshest one, but this: if your team is too busy with their usual work to experiment with AI, you are failing them.
 
