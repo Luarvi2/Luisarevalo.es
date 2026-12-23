@@ -24,7 +24,7 @@ De pequeño me fascinaban las máquinas. Los aviones, los motores, cualquier apa
 
 Con los ordenadores me pasó lo mismo. No me bastaba con usarlos: quería saber cómo pensaban y qué podía hacer con ellos. Y desde muy pronto tuve clara una idea que me sigue acompañando: la tecnología merece la pena cuando le hace la vida más fácil a alguien.
 
-Esa curiosidad me ha llevado de diseñar coches eléctricos a digitalizar programas de aviones de combate, y de ahí a montar desde cero una empresa nativa de IA. Hoy vuelvo a la defensa y la aviación, que son las máquinas más grandes y complejas que conozco: programas que duran décadas, varios países que tienen que ponerse de acuerdo y una industria que en Europa está cambiando muy deprisa. Me interesa el punto donde se cruzan la ingeniería, el desarrollo de negocio y la digitalización, ya sea en programas, proveedores, MRO o desarrollo de negocio. En aviación y defensa, casi nada depende de un solo equipo: un avión sale adelante cuando ingenieros, clientes, proveedores y socios de varios países se ponen de acuerdo. Ahí es donde más disfruto: escuchando a cada parte, traduciendo entre lo técnico y el negocio, y haciendo que las decisiones avancen.
+Esa curiosidad me ha llevado de diseñar coches eléctricos a digitalizar programas de aviones de combate, y de ahí a cofundar y construir desde cero una empresa nativa de IA. Hoy vuelvo a la defensa y la aviación, que son las máquinas más grandes y complejas que conozco: programas que duran décadas, varios países que tienen que ponerse de acuerdo y una industria que en Europa está cambiando muy deprisa. Me interesa el punto donde se cruzan la ingeniería, el desarrollo de negocio y la digitalización, ya sea en programas, proveedores, MRO o desarrollo de negocio. En aviación y defensa, casi nada depende de un solo equipo: un avión sale adelante cuando ingenieros, clientes, proveedores y socios de varios países se ponen de acuerdo. Ahí es donde más disfruto: escuchando a cada parte, traduciendo entre lo técnico y el negocio, y haciendo que las decisiones avancen.
 
 Este sitio es mi cuaderno de taller: aquí cuento cómo funciona el sector por dentro, siempre con fuentes públicas, y qué papel puede jugar la IA en ello.
 
@@ -46,7 +46,7 @@ He trabajado dentro de programas multinacionales de defensa, el Tornado y el Eur
 
 ### Ventas y negocio
 
-Un Executive MBA en IESE y una startup que ayudé a fundar y a crecer hasta 25 personas y 120.000 clientes en un año. Sé convertir una solución técnica en algo que un cliente entiende, compra y vuelve a usar.
+Un Executive MBA en IESE y una startup que cofundé y ayudé a crecer desde cero hasta 120.000 clientes en un año. Sé convertir una solución técnica en algo que un cliente entiende, compra y vuelve a usar.
 
 ### Aviación y MRO
 
@@ -102,7 +102,7 @@ Entré porque es lo que más disfruto: conectar a personas de la industria, y ha
 
 Laborai · fintech nativa de IA · Madrid
 
-Fui COO fundador de una startup que usa la IA para asesorar a la gente en sus impuestos y finanzas: 25 personas y 120.000 clientes en un año. Fue mi gran taller de IA, y lo que aprendí allí es lo que ahora quiero llevar a la defensa y al mantenimiento aeronáutico.
+Entré como cofundador y COO de una startup que usa la IA para asesorar a la gente en sus impuestos y finanzas. Partimos de cero y en un año llegamos a 120.000 clientes. Fue mi gran taller de IA, y lo que aprendí allí es lo que ahora quiero llevar a la defensa y al mantenimiento aeronáutico.
 
 ¿Prefieres la versión formal, con todas las fechas y cifras? Está en mi [LinkedIn](https://www.linkedin.com/in/luisarevalo-).
 

@@ -24,7 +24,7 @@ Als Kind haben mich Maschinen fasziniert. Flugzeuge, Motoren, jedes Gerät, das 
 
 Mit Computern war es genauso. Sie nur zu benutzen, reichte mir nicht: Ich wollte wissen, wie sie denken und was ich mit ihnen machen kann. Schon früh war mir eine Idee klar, die mich bis heute begleitet: Technik lohnt sich, wenn sie jemandem das Leben leichter macht.
 
-Diese Neugier hat mich von der Entwicklung von Elektroautos zur Digitalisierung von Kampfflugzeugprogrammen geführt, und von dort zum Aufbau eines KI-nativen Unternehmens von Grund auf. Heute kehre ich zur Verteidigung und Luftfahrt zurück, den größten und komplexesten Maschinen, die ich kenne: Programme, die Jahrzehnte dauern, mehrere Länder, die sich einigen müssen, und eine Industrie, die sich in Europa gerade sehr schnell verändert. Mich interessiert die Schnittstelle von Ingenieurwesen, Geschäftsentwicklung und Digitalisierung, ob in Programmen, bei Lieferanten, im MRO oder im Business Development. In Luftfahrt und Verteidigung hängt fast nichts von einem einzigen Team ab: Ein Flugzeug kommt voran, wenn sich Ingenieure, Kunden, Lieferanten und Partner aus mehreren Ländern einigen. Genau dort bin ich am liebsten: jeder Seite zuhören, zwischen Technik und Geschäft übersetzen und Entscheidungen voranbringen.
+Diese Neugier hat mich von der Entwicklung von Elektroautos zur Digitalisierung von Kampfflugzeugprogrammen geführt, und von dort zur Mitgründung und zum Aufbau eines KI-nativen Unternehmens von Grund auf. Heute kehre ich zur Verteidigung und Luftfahrt zurück, den größten und komplexesten Maschinen, die ich kenne: Programme, die Jahrzehnte dauern, mehrere Länder, die sich einigen müssen, und eine Industrie, die sich in Europa gerade sehr schnell verändert. Mich interessiert die Schnittstelle von Ingenieurwesen, Geschäftsentwicklung und Digitalisierung, ob in Programmen, bei Lieferanten, im MRO oder im Business Development. In Luftfahrt und Verteidigung hängt fast nichts von einem einzigen Team ab: Ein Flugzeug kommt voran, wenn sich Ingenieure, Kunden, Lieferanten und Partner aus mehreren Ländern einigen. Genau dort bin ich am liebsten: jeder Seite zuhören, zwischen Technik und Geschäft übersetzen und Entscheidungen voranbringen.
 
 Diese Seite ist mein Werkstattheft: Hier erkläre ich, wie die Branche von innen funktioniert, immer mit öffentlichen Quellen, und welche Rolle KI dabei spielen kann.
 
@@ -46,7 +46,7 @@ Ich habe in multinationalen Verteidigungsprogrammen gearbeitet, Tornado und Euro
 
 ### Vertrieb und Business
 
-Ein Executive MBA am IESE und ein Startup, das ich mitgegründet und auf 25 Personen und 120.000 Kunden in einem Jahr gebracht habe. Ich weiß, wie man aus einer technischen Lösung etwas macht, das ein Kunde versteht, kauft und weiter nutzt.
+Ein Executive MBA am IESE und ein Startup, das ich mitgegründet und in einem Jahr von null auf 120.000 Kunden gebracht habe. Ich weiß, wie man aus einer technischen Lösung etwas macht, das ein Kunde versteht, kauft und weiter nutzt.
 
 ### Luftfahrt und MRO
 
@@ -102,7 +102,7 @@ Ich bin dabei, weil es mir am meisten Freude macht: Menschen aus der Branche zus
 
 Laborai · KI-natives Fintech · Madrid
 
-Ich war Gründungs-COO eines Startups, das Menschen mit KI zu Steuern und Finanzen berät: 25 Personen und 120.000 Kunden in einem Jahr. Es war meine große KI-Werkstatt, und was ich dort gelernt habe, möchte ich jetzt in die Verteidigung und die Flugzeuginstandhaltung bringen.
+Ich bin als Mitgründer und COO bei einem Startup eingestiegen, das Menschen mit KI zu Steuern und Finanzen berät. Wir haben bei null angefangen und in einem Jahr 120.000 Kunden erreicht. Es war meine große KI-Werkstatt, und was ich dort gelernt habe, möchte ich jetzt in die Verteidigung und die Flugzeuginstandhaltung bringen.
 
 Lieber die formelle Version mit allen Daten und Zahlen? Die gibt es auf meinem [LinkedIn](https://www.linkedin.com/in/luisarevalo-).
 
